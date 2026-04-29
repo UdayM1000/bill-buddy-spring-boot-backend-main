@@ -34,6 +34,7 @@ public class ItemsController {
 	private ItemsDao itemsDao;
 
 	private HttpSession httpSession;
+	// Private fields
 
 	private UserDao userDao;
 
